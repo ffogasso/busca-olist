@@ -1,0 +1,39 @@
+# Ambientes, ferramentas e arquivos gerados
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+.DS_Store
+Thumbs.db
+*.log
+
+# Relatórios e dados de clientes
+saida/
+dados/
+relatorios/
+*.xls*
+*.csv
+*.tsv
+*.ods
+*.zip
+*.sqlite*
+*.db
+*.json
+
+# Configuração privada e credenciais locais
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+*.bin
+*.tmp
+*.local
+secrets/
